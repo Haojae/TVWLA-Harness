@@ -1,0 +1,30 @@
+{
+  "name": "TVWLA-Harness",
+  "track": "zero-shot",
+  "category": "Agent",
+  "runtime_interface": "websocket",
+  "protocol": "sim.tools/1",
+  "frozen_at_utc": "2026-12-26T17:51:26Z",
+  "embodigrade_commit": "8e372a101542b3e650abec17cdb06938aaea2ee6",
+  "auxiliary_vision_models": [
+    "IDEA-Research/grounding-dino-base",
+    "google/owlv2-base-patch16-ensemble",
+    "facebook/sam2.1-hiera-small"
+  ],
+  "combined_sha256": "83ec43346351d887abd0ea0b5f0aa8464cf095f3b96f2230d74d6a1b30626a39",
+  "files": {
+    "pyproject.toml": "da7219bbc53f716b485c0cf948622d35fa7f3e812c70406b04af78709972156c",
+    "download_weights.py": "c335662f4db1162c4d39827a7b87134a05179383f14f4d00765cf173da2e9cb8",
+    "llm.py": "09448f233b44fe77f9cd44dfcd241a3a8d98a9d364e79c3ae4be7e0f29b9d0af",
+    "vision_server.py": "1f2bfc64adca37539f14d261d9a11d73963a18f12fb886706dd5ba4daa4121bc",
+    "protocol_client.py": "2450fd3ff3be3dc6bb9ad244fac69c24e4525c902e5eb517fc790da79780785a",
+    "kinematics_guard.py": "e9583f6069625378337f481d273c97cf79e1cd810768459e8c82f306138c1565",
+    "multiview_3d.py": "d8cd2184fdb4768d483b92d6208cc29e932f4f5a0a656315985a0eb90b9179ea",
+    "skills.py": "121b3195b6ab58b89e070207e9039dd6a4d30571fc96e15acd33a08a2e39cec1",
+    "vlm_planner.py": "b4a2dd286316384dd3927e8c7317d75e0e93c981c9d53f9a379107a536011945",
+    "episode_runner.py": "20f8ecac20e50507747889ecfb49eda82c2d878fab8af8d832fb896ba8bfca42",
+    "ws_server.py": "43d9321e974cd0f8b9bd8416ea3753f846853c71aab8bceedaf4e87204f275bb",
+    "launch_server.sh": "155af22b1a59b45d742b44d8213fea08d7e0822c0b3fb1bc05be01d80a9a3b2f",
+    "audit_compliance.py": "a83996029195c7a39101625945723a3fc897eb9819da0bbb6340928cb1abd4dd"
+  }
+}
